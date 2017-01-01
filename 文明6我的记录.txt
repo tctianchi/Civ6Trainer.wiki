@@ -2,19 +2,19 @@ GameCore_Base_FinalRelease.dll    21170000
 CivilizationVI.exe               140000000
 Localization_FinalRelease.dll    180000000
 
-idaÖĞµÄGameCoreÊÇÒÔ180001000×÷ÎªÆğÊ¼µØÖ·£¬Êµ¼ÊÔËĞĞÊ±»á¸Ä±ä¡£
+idaä¸­çš„GameCoreæ˜¯ä»¥180001000ä½œä¸ºèµ·å§‹åœ°å€ï¼Œå®é™…è¿è¡Œæ—¶ä¼šæ”¹å˜ã€‚
 
-lua¼¼ÇÉ£º
-1. º¯ÊıÃû¶¼ÊÇl¿ªÍ·£¬ÓÈÆäÊÇhks_pushnamedcclosure×¢²áµÄº¯Êı
-2. lGetXXXÒ»°ã·µ»Øuserdata£¬·µ»ØÖ®Ç°»áÓĞÒ»¸öº¯Êı°üº¬hksi_lua_setfieldËµÃ÷·µ»ØÀàĞÍ£¬hksi_lua_setfieldµÄÏÂÃæÒ»¾ä»á×¢²á³ÉÔ±º¯Êı
-3. ³ÉÔ±º¯ÊıÒ»°ãÏÈ´Ólua_stateµ÷ÓÃÒ»¸öº¯ÊıÓÃÓÚ½â¿ªuserdata£¬Æä·µ»ØÖµ±ØÈ»ÓÃÓÚÊµ¼ÊµØÖ·
-4. ÒÔÏÂÕë¶ÔµÄÊÇPlayer¡¢PlayerCitiesµÈÀà£¬×¢ÒâÓÎÏ·µÄlua¶ÔÓ¦µÄÆäÊµÊÇCachePlayer¡¢CachePlayerCitiesµÈ£¬ÕâĞ©Àà
-   Ò²¿ÉÒÔĞŞ¸Ä¶øÇÒ¸ü¼Ó¼òµ¥¿ÉÏ§ÊÇÖ»¶ÁµÄ£¨¼´ÓÎÏ·ÖĞÊıÖµĞŞ¸ÄºóCache*µÄÖµ»á¸ú×Å¸Ä±ä£¬·´¹ıÀ´²»ĞĞ¡£Ã»ÓĞÕÒµ½Í¬²½µÄ·½
-   ·¨£©¡£
+luaæŠ€å·§ï¼š
+1. å‡½æ•°åéƒ½æ˜¯lå¼€å¤´ï¼Œå°¤å…¶æ˜¯hks_pushnamedcclosureæ³¨å†Œçš„å‡½æ•°
+2. lGetXXXä¸€èˆ¬è¿”å›userdataï¼Œè¿”å›ä¹‹å‰ä¼šæœ‰ä¸€ä¸ªå‡½æ•°åŒ…å«hksi_lua_setfieldè¯´æ˜è¿”å›ç±»å‹ï¼Œhksi_lua_setfieldçš„ä¸‹é¢ä¸€å¥ä¼šæ³¨å†Œæˆå‘˜å‡½æ•°
+3. æˆå‘˜å‡½æ•°ä¸€èˆ¬å…ˆä»lua_stateè°ƒç”¨ä¸€ä¸ªå‡½æ•°ç”¨äºè§£å¼€userdataï¼Œå…¶è¿”å›å€¼å¿…ç„¶ç”¨äºå®é™…åœ°å€
+4. ä»¥ä¸‹é’ˆå¯¹çš„æ˜¯Playerã€PlayerCitiesç­‰ç±»ï¼Œæ³¨æ„æ¸¸æˆçš„luaå¯¹åº”çš„å…¶å®æ˜¯CachePlayerã€CachePlayerCitiesç­‰ï¼Œè¿™äº›ç±»
+   ä¹Ÿå¯ä»¥ä¿®æ”¹è€Œä¸”æ›´åŠ ç®€å•å¯æƒœæ˜¯åªè¯»çš„ï¼ˆå³æ¸¸æˆä¸­æ•°å€¼ä¿®æ”¹åCache*çš„å€¼ä¼šè·Ÿç€æ”¹å˜ï¼Œåè¿‡æ¥ä¸è¡Œã€‚æ²¡æœ‰æ‰¾åˆ°åŒæ­¥çš„æ–¹
+   æ³•ï¼‰ã€‚
 
-C++¼¼ÇÉ£º
-1. ÕâÀïÓĞ¸öÈë¿Ú sub_18008AD00
-    ÕâÀï¸øÃ¿¸öÀà×¢²áÁË¹¹ÔìºÍÎö¹¹£¬Ö»¿´¹¹Ôì¡£Ò»°ãGetPlayerÖ®ºó½ô½Ó×ÅµÄº¯ÊıÊÇinit£¬ÀïÃæ»á×¢²á³ÉÔ±±äÁ¿²¢¸³³õÖµ
+C++æŠ€å·§ï¼š
+1. è¿™é‡Œæœ‰ä¸ªå…¥å£ sub_18008AD00
+    è¿™é‡Œç»™æ¯ä¸ªç±»æ³¨å†Œäº†æ„é€ å’Œææ„ï¼Œåªçœ‹æ„é€ ã€‚ä¸€èˆ¬GetPlayerä¹‹åç´§æ¥ç€çš„å‡½æ•°æ˜¯initï¼Œé‡Œé¢ä¼šæ³¨å†Œæˆå‘˜å˜é‡å¹¶èµ‹åˆå€¼
     Unit
       sub_1801E9180
         sub_1801A29F0
@@ -37,156 +37,156 @@ C++¼¼ÇÉ£º
       sub_18035E6E0
     DynamicModifier
       sub_18052F050
-2. ÕÒµ½³ÉÔ±ÉùÃ÷ºó£¬´úÂë¿ÉÒÔºÍlua´úÂë½áºÏ¿´£¬ÀıÈçUnitÓëUnit¶Ô±ÈÊ±m_eTypeIndexÓëluaµÄlGetType½áºÏ¿´£¬
+2. æ‰¾åˆ°æˆå‘˜å£°æ˜åï¼Œä»£ç å¯ä»¥å’Œluaä»£ç ç»“åˆçœ‹ï¼Œä¾‹å¦‚Unitä¸Unitå¯¹æ¯”æ—¶m_eTypeIndexä¸luaçš„lGetTypeç»“åˆçœ‹ï¼Œ
       memmove(??, "m_eTypeIndex", 0xC);
       ...
       *(_QWORD *)(v3 + 0xB0) = &off_180628F10;
-      *(_DWORD *)(v3 + 0xD0) = 0;               ÔÚÁ¬Ğø¸³³õÖµÖĞ£¬Õâ¸öÓëluaÒ»ÖÂ£¬ËùÒÔ²Â²âÆäËû±äÁ¿Ò²ÊÇÈç´Ë
-      *(_QWORD *)(v3 + 0xD8) = v3;              ×¢Òâ¸ö±ğ±äÁ¿Ã»ÓĞÉÏÃæÄÇ¾ä£¬µ«ÊÇÕâ¾ä»áÓĞ£¬ÕâÊ±¿ÉÒÔ×Ô¼º-8ÍË³öÈ±Ê§µÄ¸³Öµ
+      *(_DWORD *)(v3 + 0xD0) = 0;               åœ¨è¿ç»­èµ‹åˆå€¼ä¸­ï¼Œè¿™ä¸ªä¸luaä¸€è‡´ï¼Œæ‰€ä»¥çŒœæµ‹å…¶ä»–å˜é‡ä¹Ÿæ˜¯å¦‚æ­¤
+      *(_QWORD *)(v3 + 0xD8) = v3;              æ³¨æ„ä¸ªåˆ«å˜é‡æ²¡æœ‰ä¸Šé¢é‚£å¥ï¼Œä½†æ˜¯è¿™å¥ä¼šæœ‰ï¼Œè¿™æ—¶å¯ä»¥è‡ªå·±-8é€€å‡ºç¼ºå¤±çš„èµ‹å€¼
       *(_DWORD *)(v3 + 0xE0) = 0;
   
-Íæ¼ÒÏà¹Ø
-  CachePlayer¸Õ²ÅËµ¸ÄÁËÃ»ÓÃ£¬ÕâÀïÖ»ÊÇ¼ÇÂ¼Ò»ÏÂ
-    ÓĞÈô¸Élist²»È·¶¨Ê²Ã´ÒâË¼
+ç©å®¶ç›¸å…³
+  CachePlayeråˆšæ‰è¯´æ”¹äº†æ²¡ç”¨ï¼Œè¿™é‡Œåªæ˜¯è®°å½•ä¸€ä¸‹
+    æœ‰è‹¥å¹²listä¸ç¡®å®šä»€ä¹ˆæ„æ€
     1. ? = [180728970] + 37748 + 4 * index
     2. ? = [180728970] + 37618 + 4 * index
     3. cachePlayer = [180728970] + D88 * index + 8
-    Ä¿Ç°Êµ²âÒªÓÃ3
-    ÀàĞÍCachePlayer£¬³ÉÔ±º¯ÊıÔÚÕâÀï×¢²á sub_180489E80
-    ´ËºócachePlayerTreasury = cachePlayer + 7D0
-    ·µ»ØÀàĞÍCachePlayerTreasury²Î¿¼ sub_180494A70 ×¢²áµÄ
+    ç›®å‰å®æµ‹è¦ç”¨3
+    ç±»å‹CachePlayerï¼Œæˆå‘˜å‡½æ•°åœ¨è¿™é‡Œæ³¨å†Œ sub_180489E80
+    æ­¤åcachePlayerTreasury = cachePlayer + 7D0
+    è¿”å›ç±»å‹CachePlayerTreasuryå‚è€ƒ sub_180494A70 æ³¨å†Œçš„
       lGetGoldBalance = DWORD[cachePlayerTreasury + 88]
-      µ«ÊÇCachePlayerTreasury²»ÏñPlayerTreasuryÄÇÑù£¬ÕâÀïÃ»ÓĞSetGoldBalance¡£¼ä½ÓÖ¤Ã÷CachePlayerTreasuryÊÇÃ»°ì·¨Ğ´ĞŞ¸ÄÆ÷µÄ¡£
+      ä½†æ˜¯CachePlayerTreasuryä¸åƒPlayerTreasuryé‚£æ ·ï¼Œè¿™é‡Œæ²¡æœ‰SetGoldBalanceã€‚é—´æ¥è¯æ˜CachePlayerTreasuryæ˜¯æ²¡åŠæ³•å†™ä¿®æ”¹å™¨çš„ã€‚
   
-  ÀàĞÍPlayer£¬³ÉÔ±º¯ÊıÔÚÕâÀï×¢²á sub_18029CFF0
+  ç±»å‹Playerï¼Œæˆå‘˜å‡½æ•°åœ¨è¿™é‡Œæ³¨å†Œ sub_18029CFF0
     lGetCities            ok
     lGetUnits             ok
     lGetTechs             ok
     lGetTrade             ok
     lGetTreasury          ok
-    lGetCulture           ²»Ì«ºÃÏÂÊÖ£¬°üº¬ÎÄ»¯ÖµµÄÌá¹©·½¡¢ÎÄ»¯¿ªÏú¡¢ÊÇ·ñ½âËøÕş¸®¡¢ÊÇ·ñ½âËøÕş²ß
-    lGetDiplomacy         ²»Ì«ºÃÏÂÊÖ£¬°üº¬ÊÇ·ñÓëËû¹úÓĞÕ½Õù¡¢ÊÇ·ñÓö¼û¡¢ÊÇ·ñ¿É¼û
+    lGetCulture           ä¸å¤ªå¥½ä¸‹æ‰‹ï¼ŒåŒ…å«æ–‡åŒ–å€¼çš„æä¾›æ–¹ã€æ–‡åŒ–å¼€é”€ã€æ˜¯å¦è§£é”æ”¿åºœã€æ˜¯å¦è§£é”æ”¿ç­–
+    lGetDiplomacy         ä¸å¤ªå¥½ä¸‹æ‰‹ï¼ŒåŒ…å«æ˜¯å¦ä¸ä»–å›½æœ‰æˆ˜äº‰ã€æ˜¯å¦é‡è§ã€æ˜¯å¦å¯è§
     lGetReligion          ok
-    lGetResources         ok£¬ÒªÔÚ½»Ò×Ò³Ãæ¿´µ½½á¹û»òÕßµÈµ½ÏÂÒ»»ØºÏ
-    lGetGreatPeoplePoints Ã»±ØÒª£¬¿ÉÒÔÂòÀ´
+    lGetResources         okï¼Œè¦åœ¨äº¤æ˜“é¡µé¢çœ‹åˆ°ç»“æœæˆ–è€…ç­‰åˆ°ä¸‹ä¸€å›åˆ
+    lGetGreatPeoplePoints æ²¡å¿…è¦ï¼Œå¯ä»¥ä¹°æ¥
     lGetInfluence         ok
     lGetEras              ok
     
-½ğ±Ò 64bits¡£³ËÒÔ256µÄ¶¨µãĞ¡Êı
+é‡‘å¸ 64bitsã€‚ä¹˜ä»¥256çš„å®šç‚¹å°æ•°
   lGetTreasury
     playerTreasury = [[1807185D8] + 8 * index + 210] + 7D60
-    ·µ»ØÀàĞÍPlayerTreasury²Î¿¼ sub_1802A46B0 ×¢²áµÄlGetGoldBalance
+    è¿”å›ç±»å‹PlayerTreasuryå‚è€ƒ sub_1802A46B0 æ³¨å†Œçš„lGetGoldBalance
       goldBalance = [playerTreasury + A0]
 
-ĞÅÑö 64bits¡£³ËÒÔ256µÄ¶¨µãĞ¡Êı
+ä¿¡ä»° 64bitsã€‚ä¹˜ä»¥256çš„å®šç‚¹å°æ•°
   lGetReligion
     playerReligion = [[1807185D8] + 8 * index + 210] + 6A88
   
-  ·µ»ØÀàĞÍPlayerReligion²Î¿¼ sub_1802A2D70 ×¢²áµÄlGetFaithBalance
+  è¿”å›ç±»å‹PlayerReligionå‚è€ƒ sub_1802A2D70 æ³¨å†Œçš„lGetFaithBalance
     faithBalance = [playerReligion + A8]
 
-Ó°ÏìÁ¦ 64bits¡£³ËÒÔ256µÄ¶¨µãĞ¡Êı
+å½±å“åŠ› 64bitsã€‚ä¹˜ä»¥256çš„å®šç‚¹å°æ•°
   lGetInfluence
     playerInfluence = [[1807185D8] + 8 * index + 210] + 7520
 
-  ·µ»ØÀàĞÍPlayerInfluence²Î¿¼ sub_1802A11A0 ×¢²áµÄ
+  è¿”å›ç±»å‹PlayerInfluenceå‚è€ƒ sub_1802A11A0 æ³¨å†Œçš„
     lGetPointsEarned = [playerInfluence + D0]
     lGetPointsPerTurn
     lGetTokensPerThreshold
 
-¿ó²ú×ÊÔ´ 32bits
+çŸ¿äº§èµ„æº 32bits
   lGetResources
     playerResources = [[1807185D8] + 8 * index + 210] + 51C8
-  ·µ»ØÀàĞÍPlayerResources²Î¿¼ sub_1802A3360 ×¢²áµÄ
+  è¿”å›ç±»å‹PlayerResourceså‚è€ƒ sub_1802A3360 æ³¨å†Œçš„
     lHasResource
     lGetResourceAmount
-    ÕâÁ½¸öº¯ÊıÆäÊµÊÇÒ»ÑùµÄ£¬has¾ÍµÈÓÚamount == 0
-    ÆäÖĞresourceIndex²Î¿¼GameInfo.Resources()µÄÃ¿¸öÔªËØµÄ.Index
+    è¿™ä¸¤ä¸ªå‡½æ•°å…¶å®æ˜¯ä¸€æ ·çš„ï¼Œhaså°±ç­‰äºamount == 0
+    å…¶ä¸­resourceIndexå‚è€ƒGameInfo.Resources()çš„æ¯ä¸ªå…ƒç´ çš„.Index
       Base/Assets/Gameplay/Data/Improvments.xml
-      »ñÈ¡indexµÄº¯ÊıÊÇ sub_1800A7C20
+      è·å–indexçš„å‡½æ•°æ˜¯ sub_1800A7C20
         v2 = sub_180251A00();
           [[180717920] + 20] + 0xA68
         return sub_1800A6B30(v2, state)
-            [v2 + 0]¡¢[v2 + 8]ÊÇÁĞ±í¿ªÊ¼¡¢½áÊøÎ»ÖÃ£¬´Ëºó
-            [ÁĞ±íÏî + 0]¡¢[ÁĞ±íÏî + 8]·Ö±ğÊÇ2¸öÊ²Ã´Êı×Ö
+            [v2 + 0]ã€[v2 + 8]æ˜¯åˆ—è¡¨å¼€å§‹ã€ç»“æŸä½ç½®ï¼Œæ­¤å
+            [åˆ—è¡¨é¡¹ + 0]ã€[åˆ—è¡¨é¡¹ + 8]åˆ†åˆ«æ˜¯2ä¸ªä»€ä¹ˆæ•°å­—
             returnDWORD [v6 + 4]
-        Êµ²â·¢ÏÖ¾ÍÊÇ0¡¢1¡¢2¡¢...¡¢0x30£¬Ó¦¸ÃÊÇ×Ö·û´®µ½indexµÄÓ³Éä¡£Ò²¾ÍÊÇv3 = index£¬ÓÉÓÚÓĞË³ĞòËùÒÔÎÒÃÇ²»ÓÃ¹Üsub_1800A7C20Õâ¸öº¯Êı
-    »ñµÃindexÖ®ºó sub_180185530
+        å®æµ‹å‘ç°å°±æ˜¯0ã€1ã€2ã€...ã€0x30ï¼Œåº”è¯¥æ˜¯å­—ç¬¦ä¸²åˆ°indexçš„æ˜ å°„ã€‚ä¹Ÿå°±æ˜¯v3 = indexï¼Œç”±äºæœ‰é¡ºåºæ‰€ä»¥æˆ‘ä»¬ä¸ç”¨ç®¡sub_1800A7C20è¿™ä¸ªå‡½æ•°
+    è·å¾—indexä¹‹å sub_180185530
         DWORD[[[v4 + 198] + 18 * index] + 4 * 0];
   
-Î°ÈËµãÊı
+ä¼Ÿäººç‚¹æ•°
   lGetGreatPeoplePoints
     playerGreatPeoplePoints = [[1807185D8] + 8 * index + 210] + 7290
-  ·µ»ØÀàĞÍPlayerGreatPeoplePoints²Î¿¼ sub_1802A0E00 ×¢²áµÄ
+  è¿”å›ç±»å‹PlayerGreatPeoplePointså‚è€ƒ sub_1802A0E00 æ³¨å†Œçš„
     lGetPointsTotal
-      Ã»¼ÌĞø¿´
+      æ²¡ç»§ç»­çœ‹
 
-Ê±´ú 32bits
+æ—¶ä»£ 32bits
   lGetEras
     playerEras = [[1807185D8] + 8 * index + 210] + 71D8
-  ·µ»ØÀàĞÍPlayerEras²Î¿¼ sub_1802A0A60 ×¢²áµÄ
+  è¿”å›ç±»å‹PlayerEraså‚è€ƒ sub_1802A0A60 æ³¨å†Œçš„
       GetEra = DWORD[playerEras + A0]
 
-×ÔÈ»¿ÆÑ§ byte
+è‡ªç„¶ç§‘å­¦ byte
   lGetTechs
     playerTechs = [[1807185D8] + 8 * index + 210] + 66E8
-  ·µ»ØÀàĞÍPlayerTechs²Î¿¼ sub_1802A36C0 ×¢²áµÄ
+  è¿”å›ç±»å‹PlayerTechså‚è€ƒ sub_1802A36C0 æ³¨å†Œçš„
     CanResearch
     HasTech = BYTE[[playerTechs + 1E0] + index]
-    lGetScienceYield * 256 = ÒÔÏÂ¸÷ÏîÄ¿Ïà¼Ó
-      LOC_PLAYER_YIELD_SCIENCE_FROM_CITIES                ?                                             ³ÇÊĞ¿ÆÑĞÒ²ÊÇÀ´×Ô¶à¸öÇşµÀ£¬ËùÒÔ±È½ÏÂé·³
-      LOC_PLAYER_YIELD_SCIENCE_FROM_TOKENS                [playerTechs + 78] + 7520 => sub_180166840    Ã»¿´ÏÂÈ¥
-      LOC_PLAYER_YIELD_SCIENCE_FROM_TRIBUTARIES           [playerTechs + 78] + 7520  => sub_1801668B0   Ã»¿´ÏÂÈ¥
-      LOC_PLAYER_YIELD_SCIENCE_FROM_OTHER                 DWORD[playerTechs + 1A8]                      Ò²¾ÍÕâ¸ö¼òµ¥Ò»µã
-      LOC_PLAYER_YIELD_SCIENCE_MODIFIER_FROM_TRIBUTARIES  [playerTechs + 78] + 7520 => sub_180166920    Ã»¿´ÏÂÈ¥
+    lGetScienceYield * 256 = ä»¥ä¸‹å„é¡¹ç›®ç›¸åŠ 
+      LOC_PLAYER_YIELD_SCIENCE_FROM_CITIES                ?                                             åŸå¸‚ç§‘ç ”ä¹Ÿæ˜¯æ¥è‡ªå¤šä¸ªæ¸ é“ï¼Œæ‰€ä»¥æ¯”è¾ƒéº»çƒ¦
+      LOC_PLAYER_YIELD_SCIENCE_FROM_TOKENS                [playerTechs + 78] + 7520 => sub_180166840    æ²¡çœ‹ä¸‹å»
+      LOC_PLAYER_YIELD_SCIENCE_FROM_TRIBUTARIES           [playerTechs + 78] + 7520  => sub_1801668B0   æ²¡çœ‹ä¸‹å»
+      LOC_PLAYER_YIELD_SCIENCE_FROM_OTHER                 DWORD[playerTechs + 1A8]                      ä¹Ÿå°±è¿™ä¸ªç®€å•ä¸€ç‚¹
+      LOC_PLAYER_YIELD_SCIENCE_MODIFIER_FROM_TRIBUTARIES  [playerTechs + 78] + 7520 => sub_180166920    æ²¡çœ‹ä¸‹å»
 
-Éç»á¿ÆÑ§ byte
+ç¤¾ä¼šç§‘å­¦ byte
   lGetCulture
     playerCulture = [[1807185D8] + 8 * index + 210] + 4338
-  ·µ»ØÀàĞÍPlayerCulture²Î¿¼ sub_18029F8E0 ×¢²áµÄ
+  è¿”å›ç±»å‹PlayerCultureå‚è€ƒ sub_18029F8E0 æ³¨å†Œçš„
     lGetCultureCost
     lIsPolicyUnlocked
     lIsGovernmentUnlocked
     lHasCivic = BYTE[[playerCulture + 4D8] + index]
-    lGetCultureYield * 256 = ÒÔÏÂ¸÷ÏîÄ¿Ïà¼Ó sub_1801244E0
+    lGetCultureYield * 256 = ä»¥ä¸‹å„é¡¹ç›®ç›¸åŠ  sub_1801244E0
       LOC_PLAYER_YIELD_CULTURE_FROM_CITY
       LOC_PLAYER_YIELD_CULTURE_FROM_BELIEFS
       LOC_PLAYER_YIELD_CULTURE_FROM_TOKENS
       LOC_PLAYER_YIELD_CULTURE_FROM_TRIBUTARIES
-      LOC_PLAYER_YIELD_CULTURE_FROM_OTHER                DWORD[playerCulture + 6E8] ×î¼òµ¥
+      LOC_PLAYER_YIELD_CULTURE_FROM_OTHER                DWORD[playerCulture + 6E8] æœ€ç®€å•
       LOC_PLAYER_YIELD_CULTURE_MODIFIER_FROM_TRIBUTARIES
           
-Ã³Ò× 32bits
+è´¸æ˜“ 32bits
   lGetTrade
     playerTrade = [[1807185D8] + 8 * index + 210] + A28
-  ·µ»ØÀàĞÍPlayerTrade²Î¿¼ sub_1802A4430 ×¢²áµÄ
+  è¿”å›ç±»å‹PlayerTradeå‚è€ƒ sub_1802A4430 æ³¨å†Œçš„
     CountOutgoingRoutes
     GetOutgoingRouteCapacity = DWORD[playerTrade + 98]
 
-³ÇÊĞÁĞ±í
+åŸå¸‚åˆ—è¡¨
   lGetCities
    playerCities = [[1807185D8] + 8 * index + 210] + 1738
-  ·µ»ØÀàĞÍPlayerCities²Î¿¼ sub_18029E360 ×¢²áµÄ
+  è¿”å›ç±»å‹PlayerCitieså‚è€ƒ sub_18029E360 æ³¨å†Œçš„
     lGetCount = DWORD[playerCities + A0]
     lMembersAux
-      Ã»ÓĞÈËÓÃµ½
-    lMembers·µ»Øµü´úÆ÷£¬¿´²»Ì«¶®
+      æ²¡æœ‰äººç”¨åˆ°
+    lMembersè¿”å›è¿­ä»£å™¨ï¼Œçœ‹ä¸å¤ªæ‡‚
     lGetCapitalCity
       next = [playerCities + B8]
       while next
         city = *next
         if [city + 220]
-          ÊÇÊ×¶¼
+          æ˜¯é¦–éƒ½
         next = BYTE[next + 10]
-    Ã¿¸ömemberÀàĞÍCity²Î¿¼ sub_1802701B0 ×¢²áµÄ
+    æ¯ä¸ªmemberç±»å‹Cityå‚è€ƒ sub_1802701B0 æ³¨å†Œçš„
       lGetName = C_STRING[city + 718]
       lGetPopulation = DWORD[city + 1E8]
       lGetCitizens
         cityCitizens = city + E48 + 20
-        ·µ»ØÀàĞÍCityCitizens²Î¿¼ sub_1802706F0 ÕâÊÇÆÕÍ¨tableÃ»ÓĞ×¢²áº¯Êı
+        è¿”å›ç±»å‹CityCitizenså‚è€ƒ sub_1802706F0 è¿™æ˜¯æ™®é€štableæ²¡æœ‰æ³¨å†Œå‡½æ•°
       lGetGrowth sub_180270770
         growth = city + 970 + 20
-        ·µ»ØÀàĞÍCityGrowth²Î¿¼ sub_180273240 ×¢²áµÄ
+        è¿”å›ç±»å‹CityGrowthå‚è€ƒ sub_180273240 æ³¨å†Œçš„
         lGetTurnsUntilGrowth
         lGetFoodSurplus * 256 = sub_180057230 
           production_base = [growth]
@@ -198,88 +198,88 @@ C++¼¼ÇÉ£º
           LOC_CITY_YIELD_FROM_INCOMING_TRADE_ROUTES_TOOLTIP
           LOC_CITY_YIELD_FROM_PASSING_TRADE_ROUTES_TOOLTIP
           LOC_CITY_YIELD_FROM_GREATWORKS_TOOLTIP
-          LOC_CITY_YIELD_FROM_GAMEEFFECTS_TOOLTIP             DWORD[production_base + 4 * v4 + 500] << 8 ÆäÖĞ
-                                                              v4 = 0Ê±±íÊ¾¸ÄÔìÕß²ú³öÊ³Îï
-                                                              v4 = 1Ê±±íÊ¾¸ÄÔìÕß²ú³öÉú²úÁ¦
-                                                              v4 = 2Ê±±íÊ¾¸ÄÔìÕß²ú³ö½ğ±Ò
-                                                              v4 = 3Ê±±íÊ¾¸ÄÔìÕß²ú³ö¿Æ¼¼
-                                                              v4 = 4Ê±±íÊ¾¸ÄÔìÕß²ú³öÎÄ»¯
-                                                              v4 = 5Ê±±íÊ¾¸ÄÔìÕß²ú³öĞÅÑö
+          LOC_CITY_YIELD_FROM_GAMEEFFECTS_TOOLTIP             DWORD[production_base + 4 * v4 + 500] << 8 å…¶ä¸­
+                                                              v4 = 0æ—¶è¡¨ç¤ºæ”¹é€ è€…äº§å‡ºé£Ÿç‰©
+                                                              v4 = 1æ—¶è¡¨ç¤ºæ”¹é€ è€…äº§å‡ºç”Ÿäº§åŠ›
+                                                              v4 = 2æ—¶è¡¨ç¤ºæ”¹é€ è€…äº§å‡ºé‡‘å¸
+                                                              v4 = 3æ—¶è¡¨ç¤ºæ”¹é€ è€…äº§å‡ºç§‘æŠ€
+                                                              v4 = 4æ—¶è¡¨ç¤ºæ”¹é€ è€…äº§å‡ºæ–‡åŒ–
+                                                              v4 = 5æ—¶è¡¨ç¤ºæ”¹é€ è€…äº§å‡ºä¿¡ä»°
           LOC_CITY_YIELD_FROM_PROJECT_TOOLTIP
-          LOC_CITY_YIELD_FROM_UNIT_PRODUCTION_BONUS           DWORD[production_base + 3A8] << 8 ºÃÏñÃ»ÓÃ
+          LOC_CITY_YIELD_FROM_UNIT_PRODUCTION_BONUS           DWORD[production_base + 3A8] << 8 å¥½åƒæ²¡ç”¨
           LOC_CITY_YIELD_FROM_BUILDING_PRODUCTION_BONUS       DWORD[production_base + 3E0] << 8  
-          LOC_CITY_YIELD_FROM_DISTRICT_PRODUCTION_BONUS       DWORD[production_base + 418] << 8 ºÃÏñÃ»ÓÃ
+          LOC_CITY_YIELD_FROM_DISTRICT_PRODUCTION_BONUS       DWORD[production_base + 418] << 8 å¥½åƒæ²¡ç”¨
           LOC_CITY_YIELD_FROM_MODIFIER_GAMEEFFECTS_TOOLTIP    DWORD[production_base + 4 * v13 + 450] << 8
-                                                              v13¶¨ÒåÓëÉÏÃæµÄGAMEEFFECTSÒ»ÖÂ£¬µ¥Î»ÊÇ°Ù·ÖÊı
+                                                              v13å®šä¹‰ä¸ä¸Šé¢çš„GAMEEFFECTSä¸€è‡´ï¼Œå•ä½æ˜¯ç™¾åˆ†æ•°
           LOC_CITY_YIELD_FROM_RELIGIOUS_BUILDINGS_TOOLTIP
           LOC_CITY_YIELD_FROM_RELIGIOUS_FOLLOWERS_TOOLTIP
           LOC_CITY_YIELD_FROM_HAPPINESS_TOOLTIP
           LOC_CITY_YIELD_FROM_OCCUPATION_TOOLTIP
-        lGetHousing = DWORD[growth + 30] + DWORD[growth + 34] + DWORD[growth + 38] + Ò»¶Ñ¿´²»¶®µÄ¶«Î÷
+        lGetHousing = DWORD[growth + 30] + DWORD[growth + 34] + DWORD[growth + 38] + ä¸€å †çœ‹ä¸æ‡‚çš„ä¸œè¥¿
         lGetHousingFromWater
         lGetHousingFromBuildings
         lGetHousingFromImprovements
         lGetHousingFromDistricts
         lGetHousingFromCivics = DWORD[growth + 30]
-        lGetAmenities = DWORD[growth + 3C] + DWORD[growth + 40] + DWORD[growth + 44] + DWORD[growth + 48] + DWORD[growth + 4C] + DWORD[growth + 50] + Ò»¶Ñ¿´²»¶®µÄ¶«Î÷
-          µ«ÆäÖĞ[+ 4C]µÄ²¿·ÖÃ¿»ØºÏ»áÖØËãËùÒÔ²»ÄÜ¸Ä
+        lGetAmenities = DWORD[growth + 3C] + DWORD[growth + 40] + DWORD[growth + 44] + DWORD[growth + 48] + DWORD[growth + 4C] + DWORD[growth + 50] + ä¸€å †çœ‹ä¸æ‡‚çš„ä¸œè¥¿
+          ä½†å…¶ä¸­[+ 4C]çš„éƒ¨åˆ†æ¯å›åˆä¼šé‡ç®—æ‰€ä»¥ä¸èƒ½æ”¹
         lGetAmenitiesFromLuxuries
         lGetAmenitiesFromEntertainment
         lGetAmenitiesFromCivics
         lGetHappiness
       lGetBuildings
         cityBuildings = city + F50 + 20
-        ·µ»ØÀàĞÍCityBuildings²Î¿¼ sub_180270CB0 ×¢²áµÄ
+        è¿”å›ç±»å‹CityBuildingså‚è€ƒ sub_180270CB0 æ³¨å†Œçš„
         lHasBuilding
         lSetBuildingLocation
         lGetBuildingLocation
         lRemoveBuilding
         lIsPillaged
         lSetPillaged
-        »¹Ã»Ïëµ½Òª¸ÄÊ²Ã´
+        è¿˜æ²¡æƒ³åˆ°è¦æ”¹ä»€ä¹ˆ
       lGetDistricts
         cityDistricts = city + CA8 + 20
-        ·µ»ØÀàĞÍCityDistricts²Î¿¼ sub_180272B00 ×¢²áµÄ
+        è¿”å›ç±»å‹CityDistrictså‚è€ƒ sub_180272B00 æ³¨å†Œçš„
           lGetNumDistricts
           lGetNumDistrictsOfType
           lHasDistrict
           lGetDistrict
           lGetDistrictByIndex
-            ·µ»ØÀàĞÍDistrict²Î¿¼ sub_180279A70 ×¢²áµÄ
+            è¿”å›ç±»å‹Districtå‚è€ƒ sub_180279A70 æ³¨å†Œçš„
             ...
           lGetDistrictAtLocation
-        »¹Ã»Ïëµ½Òª¸ÄÊ²Ã´
+        è¿˜æ²¡æƒ³åˆ°è¦æ”¹ä»€ä¹ˆ
       lGetReligion
         cirtReligion = city + AF0 + 20
-        ·µ»ØÀàĞÍCityReligion²Î¿¼ sub_180274090 ×¢²áµÄ
+        è¿”å›ç±»å‹CityReligionå‚è€ƒ sub_180274090 æ³¨å†Œçš„
           lGetMajorityReligion
           lGetActivePantheon
           lGetNumFollowers
-        »¹Ã»Ïëµ½Òª¸ÄÊ²Ã´
+        è¿˜æ²¡æƒ³åˆ°è¦æ”¹ä»€ä¹ˆ
 
-  »¹Òª²Î¿¼C++Àà City::Instance sub_180052DE0
+  è¿˜è¦å‚è€ƒC++ç±» City::Instance sub_180052DE0
     m_aFollowerYieldModifiers  +4A8 +4B0 +4B8
     m_kGold +888
     m_kGrowth +990
     m_kCombat +AC0 +AC8 +AB8
-    ºÃÏñÒ²²»±ÈluaĞÅÏ¢¸ü¶àÁË£¬ÕâÓëUnit²»Ò»Ñù
+    å¥½åƒä¹Ÿä¸æ¯”luaä¿¡æ¯æ›´å¤šäº†ï¼Œè¿™ä¸Unitä¸ä¸€æ ·
     
-µ¥Î»ÁĞ±í
+å•ä½åˆ—è¡¨
   lGetUnits
     playerUnits = [[1807185D8] + 8 * index + 210] + 10A0
-  ·µ»ØÀàĞÍPlayerUnits²Î¿¼ sub_1802A4E40 ×¢²áµÄ
+  è¿”å›ç±»å‹PlayerUnitså‚è€ƒ sub_1802A4E40 æ³¨å†Œçš„
     lGetCount = DWORD[playerCities + A0]
     lMembers
-      ´Ó¹¹Ôì¿´¸úplayerCitiesÊÇÒ»ÑùµÄ£¬ËùÒÔ±éÀú·½·¨Ò²Ò»Ñù
+      ä»æ„é€ çœ‹è·ŸplayerCitiesæ˜¯ä¸€æ ·çš„ï¼Œæ‰€ä»¥éå†æ–¹æ³•ä¹Ÿä¸€æ ·
     lFindID
-  Èç¹ûÊÇÀàĞÍUnit£¬²Î¿¼ sub_1802A7CC0 ×¢²áµÄ
+  å¦‚æœæ˜¯ç±»å‹Unitï¼Œå‚è€ƒ sub_1802A7CC0 æ³¨å†Œçš„
     lGetX
     lGetY
     lGetType
       DWORD[unit + D0]
     lGetName  sub_1801E0A10
       if DWORD[unit + F38] != -1 && DWORD[unit + F3C] != -1 {
-        // Î°ÈËµÄÃû×Ö
+        // ä¼Ÿäººçš„åå­—
         names = [[[180717920] + 20] + 720]
         names_head = [names]
         names_tail = [names + 8]
@@ -288,7 +288,7 @@ C++¼¼ÇÉ£º
         name_2 = [names_head + 10 * name_id + 0]
         return C_STRING[name_? + 40]
       }
-      result = C_STRING[unit + E90] // ´ÓÀ´Ã»¼û¹ı·Ç¿ÕµÄÇé¿ö
+      result = C_STRING[unit + E90] // ä»æ¥æ²¡è§è¿‡éç©ºçš„æƒ…å†µ
       if result.empty {
         names = [[[180717920] + 20] + DE0]
         reault = C_STRING[[names + 8 * 2 * [unit + D0]] + 88]
@@ -297,14 +297,14 @@ C++¼¼ÇÉ£º
     lGetMaxDamage
     lGetExperience
       experience = unit + E58 + 20
-      ·µ»ØÀàĞÍUnit::Experience²Î¿¼ sub_1802A8670 ×¢²áµÄ
+      è¿”å›ç±»å‹Unit::Experienceå‚è€ƒ sub_1802A8670 æ³¨å†Œçš„
         lGetExperiencePoints = DWORD[experience + C]
         lHasPromotion = BYTE[[experience + 28] + index]
     lGetFortifyTurns
     lGetUpgradeCost
     lGetReligion
       unitReligion = unit + F68 + 20
-      ·µ»ØÀàĞÍUnit::Religion²Î¿¼ sub_1802A8EE0 ×¢²áµÄ
+      è¿”å›ç±»å‹Unit::Religionå‚è€ƒ sub_1802A8EE0 æ³¨å†Œçš„
         lGetReligiousStrength = DWORD[unitReligion + 8]
         lGetReligionType = DWORD[unitReligion + C]
         lGetSpreadCharges = DWORD[unitReligion + 10]
@@ -317,13 +317,13 @@ C++¼¼ÇÉ£º
         lIsNoForeignSpread = BYTE[unitReligion + 29] == 0
         lIsRelicUponDeath = BYTE[unitReligion + 2A] == 0
 
-  »¹Òª²Î¿¼C++Àà Unit sub_1801D9830
-    ÒÑÑéÖ¤m_eTypeIndex¡¢m_iDamageµÄµØÖ·C++ÀàºÍluaµØÖ·Ò»ÖÂ¡£ÏÂÃæÊÇÆäËû£º
+  è¿˜è¦å‚è€ƒC++ç±» Unit sub_1801D9830
+    å·²éªŒè¯m_eTypeIndexã€m_iDamageçš„åœ°å€C++ç±»å’Œluaåœ°å€ä¸€è‡´ã€‚ä¸‹é¢æ˜¯å…¶ä»–ï¼š
     m_aiBonusPointsPerKill    +430
     m_iFortifyTurns           +560
-    m_xMovesRemaining         ÒÆ¶¯Á¦*256 = [unit + 608]
-    m_iAttacksRemaining       +640  ¹¥»÷´ÎÊı£¿
-    m_iBuildCharges           +6B0  Ê£ÓàÀÍ¶¯Á¦
+    m_xMovesRemaining         ç§»åŠ¨åŠ›*256 = [unit + 608]
+    m_iAttacksRemaining       +640  æ”»å‡»æ¬¡æ•°ï¼Ÿ
+    m_iBuildCharges           +6B0  å‰©ä½™åŠ³åŠ¨åŠ›
     m_iAirSlotsModifier       +6E8
     m_bDominantConquer        +720
     m_iUpgradeDiscount        +790
@@ -338,7 +338,7 @@ C++¼¼ÇÉ£º
     m_bCanSeeThroughFeatures  +988
     m_bImmobile               +9C0
     m_bProcessedTurn          +9F8
-    m_kSightModifiers         +C58  ÊÓ¾à
+    m_kSightModifiers         +C58  è§†è·
     m_kAttackRangeModifiers   +C90
-    ¿´Ñù×Ók¡¢i¶¼ÊÇuint32£¬xÊÇuint32/256£¬bÊÇbyte/bool
+    çœ‹æ ·å­kã€iéƒ½æ˜¯uint32ï¼Œxæ˜¯uint32/256ï¼Œbæ˜¯byte/bool
     
