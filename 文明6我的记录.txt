@@ -12,7 +12,7 @@ lua技巧：
    也可以修改而且更加简单可惜是只读的（即游戏中数值修改后Cache*的值会跟着改变，反过来不行。没有找到同步的方
    法）。
 
-c语言技巧：
+C++技巧：
 1. 这里有个入口 sub_18008AD00
     这里给每个类注册了构造和析构，只看构造。一般GetPlayer之后紧接着的函数是init，里面会注册成员变量并赋初值
     Unit
@@ -303,19 +303,19 @@ c语言技巧：
     lGetFortifyTurns
     lGetUpgradeCost
     lGetReligion
-      unitReligion = F68 + F68
+      unitReligion = unit + F68 + 20
       返回类型Unit::Religion参考 sub_1802A8EE0 注册的
-        lGetReligiousStrength
-        lGetReligionType
-        lGetSpreadCharges
-        lGetNWDeferredCharges
-        lGetInitiationYield
-        lGetInitiationAmount
-        lGetEvictPercent
-        lGetForeignSpreadModifier
-        lIsConvertsBarbarians
-        lIsNoForeignSpread
-        lIsRelicUponDeath
+        lGetReligiousStrength = DWORD[unitReligion + 8]
+        lGetReligionType = DWORD[unitReligion + C]
+        lGetSpreadCharges = DWORD[unitReligion + 10]
+        lGetNWDeferredCharges = DWORD[unitReligion + 14]
+        lGetInitiationYield = DWORD[unitReligion + 18]
+        lGetInitiationAmount = DWORD[unitReligion + 1C]
+        lGetEvictPercent = DWORD[unitReligion + 20]
+        lGetForeignSpreadModifier = DWORD[unitReligion + 24]
+        lIsConvertsBarbarians = BYTE[unitReligion + 28] == 0
+        lIsNoForeignSpread = BYTE[unitReligion + 29] == 0
+        lIsRelicUponDeath = BYTE[unitReligion + 2A] == 0
 
   还要参考C++类 Unit sub_1801D9830
     已验证m_eTypeIndex、m_iDamage的地址C++类和lua地址一致。下面是其他：
@@ -341,5 +341,4 @@ c语言技巧：
     m_kSightModifiers         +C58  视距
     m_kAttackRangeModifiers   +C90
     看样子k、i都是uint32，x是uint32/256，b是byte/bool
-    
     
