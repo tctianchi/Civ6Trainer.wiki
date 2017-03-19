@@ -288,10 +288,10 @@ C++技巧：
         name_2 = [names_head + 10 * name_id + 0]
         return C_STRING[name_? + 40]
       }
-      result = C_STRING[unit + E90] // 从来没见过非空的情况
+      result = C_STRING[unit + E90] // 似乎是用户自定义名称
       if result.empty {
         names = [[[180717920] + 20] + DE0]
-        reault = C_STRING[[names + 8 * 2 * [unit + D0]] + 88]
+        result = C_STRING[[names + 8 * 2 * [unit + D0]] + 88]
       }
     lGetDamage = DWORD[unit + 528]
     lGetMaxDamage
