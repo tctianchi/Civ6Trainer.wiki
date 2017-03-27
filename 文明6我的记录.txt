@@ -1,8 +1,17 @@
-GameCore_Base_FinalRelease.dll    21170000
-CivilizationVI.exe               140000000
-Localization_FinalRelease.dll    180000000
+以下地址是以1.0.0.26.(221715) (10/07/2016)版本为例。所有地址和偏移都是十六进制。
 
-ida中的GameCore是以180001000作为起始地址，实际运行时会改变。
+核心看GameCore_Base_FinalRelease.dll。在ida中一般以180001000作为起始地址，而实际运行时会改变所以动态跟踪要做地址映射。
+例如某次跟踪得到GameCore_Base_FinalRelease.dll的base = 21170000
+
+新版本支持方法：
+1. PlayerAddress：导向玩家列表
+  1. 搜索lGetTreasury或任意下面“玩家相关”一节列出的关键字
+  2. 得到一个lua函数，进入后第一个函数进入几层就会得到这个常量
+2. ConstTextAddress：导向单位、城市的名称
+  1. 搜索lGetExperience，并找到同函数注册的另一个函数lGetName
+  1. 得到一个lua函数，第2个函数会有"Unknown Unit"的字样
+  1. 参考下面lGetName的反汇编结构找到我标注了“重要”的那一行
+3. 通常还有若干偏移会改变，只好一一回归测试一下
 
 lua技巧：
 1. 函数名都是l开头，尤其是hks_pushnamedcclosure注册的函数
@@ -42,9 +51,9 @@ C++技巧：
       ...
       *(_QWORD *)(v3 + 0xB0) = &off_180628F10;
       *(_DWORD *)(v3 + 0xD0) = 0;               在连续赋初值中，这个与lua一致，所以猜测其他变量也是如此
-      *(_QWORD *)(v3 + 0xD8) = v3;              注意个别变量没有上面那句，但是这句会有，这时可以自己-8退出缺失的赋值
+      *(_QWORD *)(v3 + 0xD8) = v3;              注意个别变量没有上面那句，但是这句会有，这时可以自己-8推出缺失的赋值
       *(_DWORD *)(v3 + 0xE0) = 0;
-  
+
 玩家相关
   CachePlayer刚才说改了没用，这里只是记录一下
     有若干list不确定什么意思
@@ -290,8 +299,8 @@ C++技巧：
       }
       result = C_STRING[unit + E90] // 似乎是用户自定义名称
       if result.empty {
-        names = [[[180717920] + 20] + DE0]
-        result = C_STRING[[names + 8 * 2 * [unit + D0]] + 88]
+        names = [[[180717920] + 20] + DE0] // 重要：名字集合
+        result = C_STRING[[names + 8 * 2 * [unit + D0]] + 88] // 重要：单位类型以及在名字集合中的位置
       }
     lGetDamage = DWORD[unit + 528]
     lGetMaxDamage
